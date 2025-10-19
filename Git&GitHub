@@ -1,0 +1,131 @@
+git&github
+git(distributed version control system)(free open source)
+command lines
+  mkdir(md) (make directory)
+  cd (change directory)
+  cd .. (go back one directory)
+  cd / (go to root directory)
+  tree (display directory structure)
+  ls (list files and directories)
+  ver(version) (check version of command prompt)
+  data (display current date)
+  time (display current time)
+  shutdown /s /t 0 (shutdown computer)
+  shutdown /r /t 0 (restart computer)
+  ipconfig (display network configuration)
+  ping (test network connection)
+  dir (list directory)
+  color xy (change color of command prompt x=background color and y=text color)
+  type nul > index.html (create empty file)
+  rmdir(rd) /s /q "OldProject"(remove directory)
+  del (delete file)
+  rename (rename file)
+  cls (clear screen)
+  echo (print text)
+  type (display file contents)
+  copy (copy file)
+  move (move file)
+  pause (pause execution)
+  exit (exit command prompt)  
+git command lines
+    git --version (check git version)
+    git init
+    git add
+    git add *
+    git branch (master or main)
+    git remote -v (origin)
+    git merge
+    git commit -m "message"
+    git config --global user.name "Hassan Sayed"
+    git config --global --unset user.name "Hassan Sayed"
+    git config --global user.email "h90752950@gmail.com"
+    git config --global --edit
+        [color="status"]
+        added=green
+        modified=yellow
+        deleted=red
+        changed=blue
+        untracked=white
+
+        [color="branch"]
+        master=green
+        main=blue
+
+    git config --list
+    git config --l
+    git config --l --show-origin
+    git help config
+    git clone https://github.com/Hassan0Said/Git_Course.git
+    git push origin master
+    git push origin main
+    git pull origin = (git fetch + git merge)
+    git fetch 
+    git checkout
+    git status
+    git reset head
+
+
+gitHub(gitLab , bitBucket)(server)
+repository(repo)
+branch
+local repository
+remote repository
+merge
+stage
+modified(added or deleted or updated)
+commit
+clone
+push
+pull
+pull Request(PR)
+permissions
+README.md(markdown) 
+comments
+contributors
+meta data
+reload
+working directory =======> staging area =========> local repo ========>remote repo 
+                  git add              git commit             git push
+                <=================================            <=======
+                 git checkout and git merge                    git fetch
+
+settings => collaborators => manage access => add people
+view invitation => accept invitation
+centeralized repo 
+
+//public key
+ssh-keygen -t rsa -b 4096 -C "h90752950@gmail"
+  ssh(secure shell key) (protocol)
+  keygen(key generation) 
+  -t(type) rsa
+  rsa(rivest-shamir-adleman) (encryption algorithm)
+  -b(bits) 4096 (key size)
+  -C(comment) 
+password for my public key "Hassan Sayed@2005"
+type %USERPROFILE%\.ssh\id_rsa.pub (display public key)
+
+setting => SSH and GPG keys => New SSH key
+title: My Home PC
+key: (paste public key here)
+ssh -T git@github.com(to conncet with github)
+
+//========================================================================================//
+if you start craete files from your pc not clone prepared files from repo on github 
+echo "# Course" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M master
+git remote add origin git@github.com:YourUserName/Course.git
+git push -u origin master
+
+
+if you has already files 
+from green button code
+git remote add origin https://github.com/Hassan0Said/Course.git(HTTPS)
+git branch -M master
+git push -u origin master
+
+git remote add origin git@github.com:Hassan0Said/Course.git(SSH)
+git branch -M master
+git push -u origin master(-u (pull and push in the same time))
